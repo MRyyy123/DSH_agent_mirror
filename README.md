@@ -2,7 +2,7 @@
 
 一个只读的 DSH（DeepSeek Harness）插件：当 DSH、ChatGPT、Claude 同时在本机时，把 **ChatGPT（Codex）** 和 **Claude（Claude Desktop / Claude Code）** 自己写入本机的会话记录，实时整理成 DSH 能读、人也能看的「思考 · 命令 · 交付结果」。
 
-> 当前版本 v1.0.2 已在 Windows + DSH Desktop `0.3.0-rc.5` 上实测：DSH 会话页出现 **外脑观测** 标签；`agent_mirror_status` / `agent_mirror_read` 成功读取真实的 ChatGPT（Codex）与 Claude（Desktop / Code）本地记录。
+> 当前版本 v1.0.3 已在 Windows + DSH Desktop `0.3.0-rc.5` 上实测：DSH 会话页出现 **外脑观测** 标签；`agent_mirror_status` / `agent_mirror_read` 成功读取真实的 ChatGPT（Codex）与 Claude（Desktop / Code）本地记录。
 
 ## 它能看到什么
 
@@ -28,10 +28,10 @@
 
 ## 在 DSH 中安装
 
-从 GitHub Release 的插件包安装（推荐）：
+从 GitHub 仓库的版本标签安装（推荐）：
 
 ```powershell
-dsh plugin --profile desktop add "https://github.com/MRyyy123/CHAT8/releases/download/v1.0.2/dsh-agent-mirror-1.0.2.tgz"
+dsh plugin --profile desktop add "https://github.com/MRyyy123/CHAT8/archive/refs/tags/v1.0.3.tar.gz"
 ```
 
 或者先克隆/解压本仓库，再从源码目录安装：
@@ -44,7 +44,7 @@ dsh plugin --profile desktop add "file:<dsh-agent-mirror 目录的绝对路径>"
 Windows 上若 `dsh` 不在 `PATH`，使用 DSH 安装目录自带的 CLI，例如 `<DSH 安装目录>\resources\runtime\cli\bin\dsh.cmd`，其后的参数相同。
 
 - DSH 开启配置热重载（HMR）时，安装后插件立即生效，无需重启；若你的环境没有 HMR，按提示重启 DSH。
-- 也可以在 DSH 的 **插件 / Plugins → 添加插件** 中填写本仓库或 Release 插件包地址。
+- 也可以在 DSH 的 **插件 / Plugins → 添加插件** 中填写本仓库地址（或上面版本标签归档的 URL）。
 - 查看安装后的插件文件位于：`%USERPROFILE%\.dsh\profiles\desktop\node_modules\dsh-agent-mirror`。使用源码目录（`file:`）依赖时，升级源码后需要重新安装（见「更新与卸载」）。
 
 验证安装：
@@ -186,7 +186,7 @@ node scripts/probe.mjs claude 6     # 只读实时探测本机转录（不经过
 
 ```powershell
 dsh plugin --profile desktop remove dsh-agent-mirror
-dsh plugin --profile desktop add "<本仓库目录的绝对路径，或 Release 插件包 URL / 本地 tgz>"
+dsh plugin --profile desktop add "<本仓库目录的绝对路径，或 GitHub 版本标签归档 URL / 本地 tgz>"
 ```
 
 卸载：

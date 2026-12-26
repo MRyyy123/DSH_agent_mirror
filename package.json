@@ -1,6 +1,6 @@
 {
   "name": "dsh-agent-mirror",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "在 DSH 内实时查看 ChatGPT（Codex）与 Claude（Desktop / Code）的思考、命令和交付结果。",
   "license": "MIT",
   "author": "MRyyy123",
