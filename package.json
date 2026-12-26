@@ -1,16 +1,16 @@
 {
   "name": "dsh-agent-mirror",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "在 DSH 内实时查看 ChatGPT（Codex）与 Claude（Desktop / Code）的思考、命令和交付结果。",
   "license": "MIT",
   "author": "MRyyy123",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/MRyyy123/CHAT8.git"
+    "url": "git+https://github.com/MRyyy123/DSH_agent_mirror.git"
   },
-  "homepage": "https://github.com/MRyyy123/CHAT8#readme",
+  "homepage": "https://github.com/MRyyy123/DSH_agent_mirror#readme",
   "bugs": {
-    "url": "https://github.com/MRyyy123/CHAT8/issues"
+    "url": "https://github.com/MRyyy123/DSH_agent_mirror/issues"
   },
   "keywords": [
     "deepseek-harness",

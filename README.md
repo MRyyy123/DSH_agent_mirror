@@ -4,7 +4,7 @@
 
 ![外脑观测台界面：在 DSH 中查看 ChatGPT 与 Claude 的思考、命令和交付结果](docs/preview.png)
 
-> 当前版本 v1.0.3 已在 Windows + DSH Desktop `0.3.0-rc.5` 上实测：DSH 会话页出现 **外脑观测** 标签；`agent_mirror_status` / `agent_mirror_read` 成功读取真实的 ChatGPT（Codex）与 Claude（Desktop / Code）本地记录。
+> 当前版本 v1.0.4 已在 Windows + DSH Desktop `0.3.0-rc.5` 上实测：DSH 会话页出现 **外脑观测** 标签；`agent_mirror_status` / `agent_mirror_read` 成功读取真实的 ChatGPT（Codex）与 Claude（Desktop / Code）本地记录。
 
 ## 它能看到什么
 
@@ -33,13 +33,13 @@
 从 GitHub 仓库的版本标签安装（推荐）：
 
 ```powershell
-dsh plugin --profile desktop add "https://github.com/MRyyy123/CHAT8/archive/refs/tags/v1.0.3.tar.gz"
+dsh plugin --profile desktop add "https://github.com/MRyyy123/DSH_agent_mirror/archive/refs/tags/v1.0.4.tar.gz"
 ```
 
 或者先克隆/解压本仓库，再从源码目录安装：
 
 ```powershell
-git clone https://github.com/MRyyy123/CHAT8.git dsh-agent-mirror
+git clone https://github.com/MRyyy123/DSH_agent_mirror.git dsh-agent-mirror
 dsh plugin --profile desktop add "file:<dsh-agent-mirror 目录的绝对路径>"
 ```
 
