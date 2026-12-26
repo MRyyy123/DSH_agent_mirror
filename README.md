@@ -2,6 +2,8 @@
 
 一个只读的 DSH（DeepSeek Harness）插件：当 DSH、ChatGPT、Claude 同时在本机时，把 **ChatGPT（Codex）** 和 **Claude（Claude Desktop / Claude Code）** 自己写入本机的会话记录，实时整理成 DSH 能读、人也能看的「思考 · 命令 · 交付结果」。
 
+![外脑观测台界面：在 DSH 中查看 ChatGPT 与 Claude 的思考、命令和交付结果](docs/preview.png)
+
 > 当前版本 v1.0.3 已在 Windows + DSH Desktop `0.3.0-rc.5` 上实测：DSH 会话页出现 **外脑观测** 标签；`agent_mirror_status` / `agent_mirror_read` 成功读取真实的 ChatGPT（Codex）与 Claude（Desktop / Code）本地记录。
 
 ## 它能看到什么
