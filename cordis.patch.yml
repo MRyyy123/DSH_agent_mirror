@@ -1,0 +1,10 @@
+- insert:
+    - id: dsh-agent-mirror
+      name: dsh-agent-mirror
+      config:
+        pollMs: 1500
+        processPollMs: 5000
+        maxSessionsPerAgent: 20
+        lookbackHours: 168
+        includeArchived: true
+        processDetection: true

@@ -1,0 +1,7 @@
+# Local DSH installation backup and build/package artifacts
+_profile-backup/
+node_modules/
+*.tgz
+*.zip
+.DS_Store
+Thumbs.db
